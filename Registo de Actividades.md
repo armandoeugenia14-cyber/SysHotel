@@ -30,3 +30,13 @@ Foi elaboradoo primeiro Diagrama Entidade-Relacionamento(DER),contendo 7 entidad
 . Criação do ficheiro schema.sql.
 . Implementação da base de dados no SQL Server.
 . Registo das alterações atráves do Git  Github.
+
+
+
+
+
+
+
+
+
+
