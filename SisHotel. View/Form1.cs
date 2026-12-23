@@ -16,5 +16,26 @@ namespace SisHotel.View
         {
             InitializeComponent();
         }
+
+        private void btnTestarConexao_Click(object sender, EventArgs e)
+        {
+
+            try
+            {
+                SisHotel.Negocio.TesteConexao teste =
+                    new
+                    SisHotel.Negocio.TesteConexao();
+                bool resultado = teste.Testar();
+                
+                if (resultado)
+                {
+                    MessageBox.Show(" Ligação à base de dados SysHotel realizada com sucesso!");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.ToString());
+            }
+        } 
     }
 }
