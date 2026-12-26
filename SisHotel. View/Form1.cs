@@ -36,6 +36,11 @@ namespace SisHotel.View
             {
                 MessageBox.Show(ex.ToString());
             }
-        } 
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -44,7 +44,44 @@ Resultado otido:
 Ligação á base de dados estabelecida com sucesso.
 
 
+##25-26/12/2026- Desenvolvimento da Gestão de Utilizadores e Autenticação
 
+### Atividades realizadas
+
+- Implementação da gestão de utilizadores.
+- Criação dos perfis Administrador, Rececionista e Financeiro.
+- Organização das permissões de acesso por perfil.
+- Implementação das camadas DAL, Modelo e BLL.
+- Ligação da aplicação à base de dados SQL Server.
+- Implementação do registo de utilizadores.
+- Validação dos campos obrigatórios.
+- Proteção das palavras-passe através de hash com PBKDF2.
+- Criação do formulário de Login.
+- Implementação da autenticação de utilizadores.
+- Implementação da opção para mostrar e ocultar a palavra-passe.
+- Configuração do Login como formulário inicial da aplicação.
+- Criação do botão Sair com confirmação antes de fechar o sistema.
+
+### Testes realizados
+
+- Testado o registo de utilizadores com sucesso.
+- Testada a limpeza dos campos do formulário.
+- Testada a visualização e ocultação da palavra-passe.
+- Testada a autenticação com credenciais válidas.
+- Confirmada a mensagem de acesso autorizado.
+- Testado o botão Sair, incluindo as opções Sim e Não.
+
+### Estado atual do projeto
+
+Concluída a primeira versão funcional da gestão de utilizadores e do Login.
+
+### Próximas atividades
+
+- Desenvolver o formulário principal do SysHotel.
+- Implementar a navegação após a autenticação.
+- Aplicar as permissões conforme o perfil do utilizador.
+- Continuar o desenvolvimento dos módulos de gestão hoteleira.
+- Realizar testes e melhorar a interface.
 
 
 

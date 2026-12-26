@@ -40,6 +40,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BLL\HospedeBLL.cs" />
+    <Compile Include="BLL\PalavraPasseSegura.cs" />
+    <Compile Include="BLL\PerfilBLL.cs" />
+    <Compile Include="BLL\UtilizadorBLL.cs" />
     <Compile Include="Class1.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="TesteConexao.cs" />
