@@ -47,12 +47,14 @@ namespace SisHotel.View
 
             bool acesso = utilizadorBLL.ValidarAcesso(
                 txtNomeUtilizador.Text.Trim(),
-                txtPalavraPasse.Text
-            );
+                txtPalavraPasse.Text );
 
             if (acesso)
             {
                 MessageBox.Show("Acesso autorizado!");
+                FrmPrincipal pricipal = new FrmPrincipal();
+                pricipal.Show();
+                this.Hide();
             }
             else
             {
@@ -73,6 +75,46 @@ namespace SisHotel.View
             {
                 Application.Exit();
             }
+        }
+
+        private void lblTitulo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblSubtitulo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblPalavraPasse_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblNomeUtilizador_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox2_Click_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

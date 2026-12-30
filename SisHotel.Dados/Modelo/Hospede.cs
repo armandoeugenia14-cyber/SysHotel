@@ -1,4 +1,4 @@
-﻿ using System;
+﻿  using System;
 
 namespace SisHotel.Dados.Modelo
 {
@@ -13,3 +13,4 @@ namespace SisHotel.Dados.Modelo
 
     }
 }
+  

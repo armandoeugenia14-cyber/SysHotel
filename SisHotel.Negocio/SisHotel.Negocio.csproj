@@ -43,6 +43,8 @@
     <Compile Include="BLL\HospedeBLL.cs" />
     <Compile Include="BLL\PalavraPasseSegura.cs" />
     <Compile Include="BLL\PerfilBLL.cs" />
+    <Compile Include="BLL\QuartoBLL.cs" />
+    <Compile Include="BLL\TipoQuartoBLL.cs" />
     <Compile Include="BLL\UtilizadorBLL.cs" />
     <Compile Include="Class1.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

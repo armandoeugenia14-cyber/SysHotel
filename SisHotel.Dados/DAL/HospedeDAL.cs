@@ -8,6 +8,7 @@ namespace SisHotel.Dados.DAL
    public class HospedeDAL
     {
         private Conexao conexao = new Conexao();
+
         public void Inserir(Hospede hospede)
         {
             using (SqlConnection ligacao = conexao.ObterConexao())
@@ -33,6 +34,7 @@ namespace SisHotel.Dados.DAL
                 }
             }
         }
+
         public DataTable Listar()
         {
             using (SqlConnection ligacao = conexao.ObterConexao())
@@ -49,6 +51,7 @@ namespace SisHotel.Dados.DAL
                 }
             }
         }
+
         public void Actualizar(Hospede hospede)
         {
             using (SqlConnection ligacao = conexao.ObterConexao())
@@ -75,6 +78,7 @@ namespace SisHotel.Dados.DAL
                 }
             }
         }
+
         public void Eliminar(int hospedeID)
         {
             using (SqlConnection ligacao = conexao.ObterConexao())

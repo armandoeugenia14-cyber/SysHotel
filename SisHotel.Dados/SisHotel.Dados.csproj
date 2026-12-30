@@ -44,9 +44,13 @@
     <Compile Include="Conexao.cs" />
     <Compile Include="DAL\HospedeDAL.cs" />
     <Compile Include="DAL\PerfilDAL.cs" />
+    <Compile Include="DAL\QuartoDAL.cs" />
+    <Compile Include="DAL\TipoQuartoDAL.cs" />
     <Compile Include="DAL\UtilizadorDAL.cs" />
     <Compile Include="Modelo\Hospede.cs" />
     <Compile Include="Modelo\Perfil.cs" />
+    <Compile Include="Modelo\Quarto.cs" />
+    <Compile Include="Modelo\TipoQuarto.cs" />
     <Compile Include="Modelo\Utilizador.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>

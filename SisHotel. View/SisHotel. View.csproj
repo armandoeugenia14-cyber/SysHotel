@@ -52,11 +52,35 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmHospedes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmHospedes.Designer.cs">
+      <DependentUpon>FrmHospedes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmListarHospedes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmListarHospedes.Designer.cs">
+      <DependentUpon>FrmListarHospedes.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmLogin.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FrmLogin.Designer.cs">
       <DependentUpon>FrmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPrincipal.Designer.cs">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmQuartos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmQuartos.Designer.cs">
+      <DependentUpon>FrmQuartos.cs</DependentUpon>
     </Compile>
     <Compile Include="FrmUtilizador.cs">
       <SubType>Form</SubType>
@@ -66,8 +90,20 @@
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmHospedes.resx">
+      <DependentUpon>FrmHospedes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmListarHospedes.resx">
+      <DependentUpon>FrmListarHospedes.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmLogin.resx">
       <DependentUpon>FrmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPrincipal.resx">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmQuartos.resx">
+      <DependentUpon>FrmQuartos.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmUtilizador.resx">
       <DependentUpon>FrmUtilizador.cs</DependentUpon>
@@ -80,6 +116,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -98,10 +135,32 @@
     <WCFMetadata Include="Service References\" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\SisHotel.Dados\SisHotel.Dados.csproj">
+      <Project>{52a4c563-21cd-4e1b-a825-2c8de426bc5d}</Project>
+      <Name>SisHotel.Dados</Name>
+    </ProjectReference>
     <ProjectReference Include="..\SisHotel.Negocio\SisHotel.Negocio.csproj">
       <Project>{eae5af22-0f9f-4de3-ba15-5edab1f4e4d5}</Project>
       <Name>SisHotel.Negocio</Name>
     </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_0000000053b091f49192081870673d00.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1798420709311.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_00000000ff989210b45fdf277f3f499a.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_000000005f609210b16ff2c105aa295d~2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_00000000ff989210b45fdf277f3f499a1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file_000000005f609210b16ff2c105aa295d.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

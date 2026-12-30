@@ -55,24 +55,27 @@ namespace SisHotel.View
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(66, 9);
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.DarkGreen;
+            this.label1.Location = new System.Drawing.Point(25, 20);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(151, 13);
+            this.label1.Size = new System.Drawing.Size(356, 37);
             this.label1.TabIndex = 0;
             this.label1.Text = "GESTÃO DE UTILIZADORES";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(12, 49);
+            this.label2.Location = new System.Drawing.Point(12, 57);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(82, 13);
             this.label2.TabIndex = 1;
             this.label2.Text = "Nome Completo";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // txtNomeCompleto
             // 
-            this.txtNomeCompleto.Location = new System.Drawing.Point(12, 65);
+            this.txtNomeCompleto.Location = new System.Drawing.Point(12, 77);
             this.txtNomeCompleto.Name = "txtNomeCompleto";
             this.txtNomeCompleto.Size = new System.Drawing.Size(150, 20);
             this.txtNomeCompleto.TabIndex = 2;
@@ -151,7 +154,8 @@ namespace SisHotel.View
             // 
             // FrmUtilizadores
             // 
-            this.ClientSize = new System.Drawing.Size(500, 309);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
+            this.ClientSize = new System.Drawing.Size(518, 318);
             this.Controls.Add(this.btnLimpar);
             this.Controls.Add(this.btnRegistar);
             this.Controls.Add(this.cboPerfil);
@@ -163,6 +167,7 @@ namespace SisHotel.View
             this.Controls.Add(this.txtNomeCompleto);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "FrmUtilizadores";
             this.Load += new System.EventHandler(this.FrmUtilizador_Load);
             this.ResumeLayout(false);
@@ -225,6 +230,11 @@ namespace SisHotel.View
             txtNomeUtilizador.Clear();
             txtPalavraPasse.Clear();
             cboPerfil.SelectedIndex = -1;
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
